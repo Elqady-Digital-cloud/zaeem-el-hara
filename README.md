@@ -35,4 +35,13 @@ A fully fictional Egyptian street-life tycoon game. Mobile-first, Arabic (Egypti
 
 Single-file React + TypeScript build (`index.html`). Progress saves locally on the device only (localStorage) — no server, no accounts online yet.
 
-أسماء الشوارع والمناطق مستوحاة من بيانات © مساهمو OpenStreetMap ومصادر محلية.
+## المصادر والتراخيص | Credits and licenses
+
+أسماء الشوارع والمناطق مستوحاة من بيانات © مساهمو OpenStreetMap (OSM) ومصادر محلية. بيانات OSM متاحة برخصة Open Database License (ODbL). التفاصيل: https://www.openstreetmap.org/copyright
+
+Street and area names are derived from data © OpenStreetMap contributors, available under the Open Database License (ODbL). See https://www.openstreetmap.org/copyright
+
+## قائمة فحص قبل أي إصدار تجاري | Release checklist
+
+- [ ] فحص التزامات ترخيص بيانات OSM (ODbL: الإسناد، والمشاركة بالمثل لو البيانات المشتقة اتنشرت) قبل أي ادعاء بيع أو ترخيص تجاري للعبة. لسه متفحصش.
+- [ ] Review the OSM data license obligations (ODbL attribution and share-alike for derived databases) before making any claim about selling or commercially licensing the game. Not yet reviewed.
