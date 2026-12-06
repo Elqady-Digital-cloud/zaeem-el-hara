@@ -6,7 +6,8 @@ A fully fictional Egyptian street-life tycoon game. Mobile-first, Arabic (Egypti
 
 ## العب دلوقتي | Play
 
-- https://elqady-digital-cloud.github.io/zaeem-el-hara/
+- https://elqady-digital-cloud.github.io/zaeem-el-hara
+- يتثبت كتطبيق على الموبايل (PWA): من Chrome اختار تثبيت التطبيق أو Add to Home screen، وبعد أول تحميل بيشتغل أوفلاين/
 
 ## اللي في اللعبة | Features
 
